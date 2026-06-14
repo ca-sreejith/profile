@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B4F3A" />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var s = localStorage.getItem("sreejith-theme");
+          var dark =
+            s === "dark" ||
+            (!s &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) {
+            document.documentElement.classList.add("dark");
+            document.documentElement.style.colorScheme = "dark";
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Primary Meta -->
+    <title>Sreejith S — Chartered Accountant | Finance & Business Analyst</title>
+    <meta
+      name="description"
+      content="Sreejith S — CA Finalist, Finance & Business Analyst sharing insights on finance, business strategy, taxation, valuations, corporate analysis, and real-world case studies."
+    />
+    <meta
+      name="keywords"
+      content="Sreejith S, Chartered Accountant, CA Finalist, Finance Analyst, Business Analyst, Audit, Taxation, Valuation, Corporate Analysis, Finance Content Creator"
+    />
+    <meta name="author" content="Sreejith S" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://sreejiths.com/" />
+
+    <!-- Favicon: inline monogram -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B4F3A'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23C9A227'%3ESS%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B4F3A'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23C9A227'%3ESS%3C/text%3E%3C/svg%3E" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Sreejith S" />
+    <meta property="og:title" content="Sreejith S — Chartered Accountant | Finance & Business Analyst" />
+    <meta
+      property="og:description"
+      content="CA Finalist | Finance & Business Analyst | Audit | Taxation | Valuation. Sharing insights on finance, business strategy, valuations, corporate analysis, and real-world case studies."
+    />
+    <meta property="og:url" content="https://sreejiths.com/" />
+    <meta property="og:image" content="https://sreejiths.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="profile:first_name" content="Sreejith" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sreejith S — Chartered Accountant | Finance & Business Analyst" />
+    <meta
+      name="twitter:description"
+      content="CA Finalist | Finance & Business Analyst. Insights on finance, taxation, valuations, corporate analysis, and real-world case studies."
+    />
+    <meta name="twitter:image" content="https://sreejiths.com/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Sreejith S — Finance & Business Analyst" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sreejith S",
+        "jobTitle": "Chartered Accountant & Finance Business Analyst",
+        "description": "CA Finalist sharing insights on finance, business strategy, taxation, valuations, and corporate analysis.",
+        "url": "https://sreejiths.com/",
+        "image": "https://sreejiths.com/og-image.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/sreejiths",
+          "https://x.com/sreejiths"
+        ],
+        "knowsAbout": [
+          "Chartered Accountancy",
+          "Finance",
+          "Business Analysis",
+          "Audit",
+          "Taxation",
+          "Valuation",
+          "Corporate Analysis"
+        ]
+      }
+    </script>
+
+    <!-- Analytics-ready: replace G-XXXXXXXXXX with your Measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
